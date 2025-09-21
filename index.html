@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Home - Shiva Sai Travels | Premium Travel Experiences</title>
+  <meta name="description" content="Discover extraordinary journeys with Shiva Sai Travels. Expertly crafted tours to breathtaking destinations worldwide for unforgettable memories.">
+  <meta name="keywords" content="travel agency, world tours, vacation packages, luxury travel, adventure tours">
+
+  <!-- Favicons -->
+  <link href="images/favicon.ico" rel="icon">
+  <link href="images/favicon.ico" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: TravelTime
+  * Template URL: https://bootstrapmade.com/traveltime-bootstrap-travel-template/
+  * Updated: Jul 28 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <img src="images/shiva-sai-travels.png" alt="shiva sai travels logo" class="img-fluid" loading="lazy">
+        <h1 class="sitename">Shiva Sai Travels</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="tours.html">Tours</a></li>
+          <!-- <li><a href="gallery.html">Gallery</a></li> -->
+          <!-- <li><a href="blog.html">Blog</a></li> -->
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="index.html#about">Begin Your Journey</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Travel Hero Section -->
+    <section id="travel-hero" class="travel-hero section dark-background">
+
+      <div class="container">
+
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="content">
+              <h1>Embark on Extraordinary Adventures</h1>
+              <p class="lead">Discover breathtaking destinations and create lifelong memories with our meticulously crafted travel experiences designed for the discerning explorer.</p>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+                <a href="tours.html" class="btn btn-outline-light">View Premium Tours</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mt-5 mt-lg-0">
+            <div class="booking-form">
+              <form action="" method="post">
+                <div class="row gy-3">
+                  <div class="col-md-12">
+                    <label for="destination">Dream Destination</label>
+                    <input type="text" name="destination" id="destination" class="form-control" placeholder="Where shall we take you?" required="">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="check-in">Departure Date</label>
+                    <input type="date" name="checkin" id="check-in" class="form-control" required="">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="check-out">Return Date</label>
+                    <input type="date" name="checkout" id="check-out" class="form-control" required="">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="adults">Adults</label>
+                    <input type="number" name="adults" id="adults" class="form-control" min="1" max="20" value="2" required="">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="children">Children</label>
+                    <input type="number" name="children" id="children" class="form-control" min="0" max="20" value="0">
+                  </div>
+                  <div class="col-md-12 text-center">
+                    <button type="submit" class="btn btn-accent w-100 mt-3">Discover Your Journey</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Travel Hero Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <div class="container">
+
+        <!-- Main Content Grid -->
+        <div class="content-grid">
+          <div class="row g-4 align-items-stretch">
+
+            <!-- About Section -->
+            <div class="col-lg-6">
+              <div class="about-block">
+                <div class="about-header">
+                  <span class="section-badge">Our Excellence</span>
+                  <h3>Crafting Unforgettable Travel Experiences</h3>
+                </div>
+                <div class="about-content">
+                  <p>At Shiva Sai Travels, we transform ordinary trips into extraordinary journeys. With meticulous attention to detail and unparalleled expertise, we create seamless travel experiences that exceed expectations.</p>
+                  <p>Our passion for exploration and commitment to excellence ensures every journey with us becomes a cherished memory that lasts a lifetime.</p>
+
+                  <div class="feature-list">
+                    <div class="feature-item">
+                      <i class="bi bi-check-circle-fill"></i>
+                      <span>Expert local guides with unparalleled destination knowledge</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="bi bi-check-circle-fill"></i>
+                      <span>Tailored itineraries designed around your unique preferences</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="bi bi-check-circle-fill"></i>
+                      <span>Round-the-clock concierge support throughout your journey</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Image Showcase -->
+            <div class="col-lg-6">
+              <div class="image-showcase">
+                <div class="main-image">
+                  <img src="assets/img/travel/showcase-12.webp" alt="Extraordinary Travel Experience" class="img-fluid rounded-3">
+                  <div class="overlay-badge">
+                    <div class="badge-content">
+                      <i class="bi bi-award-fill"></i>
+                      <div class="badge-text">
+                        <strong>Industry Excellence</strong>
+                        <span>Premium Travel Agency 2024</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="floating-card">
+                  <img src="assets/img/travel/misc-8.webp" alt="Satisfied Travelers" class="img-fluid rounded-2">
+                  <div class="card-content">
+                    <div class="rating">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <span>4.9/5</span>
+                    </div>
+                    <p>"Absolutely transformative experience!"</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div><!-- End Main Content Grid -->
+
+        <!-- Why Choose Us Section -->
+        <div class="why-choose-wrapper">
+          <div class="section-header text-center">
+            <span class="section-badge">Why Choose Us</span>
+            <h3>Exceptional Travel Experiences</h3>
+            <p>Discover the difference that sets us apart in creating journeys that inspire and transform</p>
+          </div>
+
+          <div class="features-container">
+            <div class="row g-4">
+
+              <div class="col-lg-3 col-md-6">
+                <div class="feature-box">
+                  <div class="feature-icon-wrapper">
+                    <div class="feature-icon">
+                      <i class="bi bi-compass"></i>
+                    </div>
+                  </div>
+                  <h4>Expert Guidance</h4>
+                  <p>Navigate the world with confidence through our seasoned travel expertise</p>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-md-6">
+                <div class="feature-box">
+                  <div class="feature-icon-wrapper">
+                    <div class="feature-icon">
+                      <i class="bi bi-heart-fill"></i>
+                    </div>
+                  </div>
+                  <h4>Personalized Journeys</h4>
+                  <p>Experiences crafted exclusively around your dreams and preferences</p>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-md-6">
+                <div class="feature-box">
+                  <div class="feature-icon-wrapper">
+                    <div class="feature-icon">
+                      <i class="bi bi-lightning-charge-fill"></i>
+                    </div>
+                  </div>
+                  <h4>Seamless Booking</h4>
+                  <p>Effortless reservation process with instant confirmation and support</p>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-md-6">
+                <div class="feature-box">
+                  <div class="feature-icon-wrapper">
+                    <div class="feature-icon">
+                      <i class="bi bi-globe-americas"></i>
+                    </div>
+                  </div>
+                  <h4>Global Network</h4>
+                  <p>Extensive worldwide connections ensuring premium access and exclusivity</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div><!-- End Why Choose Us Section -->
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+    <!-- Featured Destinations Section -->
+    <section id="featured-destinations" class="featured-destinations section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Premium Destinations</h2>
+        <div><span>Discover Our</span> <span class="description-title">Exquisite Destinations</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="image-wrapper">
+                <img src="assets/img/travel/destination-1.webp" alt="Santorini, Greece" class="img-fluid">
+                <div class="overlay">
+                  <div class="badge">Most Popular</div>
+                </div>
+              </div>
+              <div class="content">
+                <h4>Santorini, Greece</h4>
+                <p>Experience legendary sunsets and pristine white-washed villages overlooking the mesmerizing Aegean Sea.</p>
+                <div class="features">
+                  <span class="feature-tag">Romantic</span>
+                  <span class="feature-tag">Luxury</span>
+                </div>
+                <div class="card-footer">
+                  <div class="tours-count">12 Exclusive Tours</div>
+                  <a href="#" class="explore-btn">
+                    Discover <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Destination Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="image-wrapper">
+                <img src="assets/img/travel/destination-5.webp" alt="Bali, Indonesia" class="img-fluid">
+                <div class="overlay">
+                  <div class="badge featured">Editor's Choice</div>
+                </div>
+              </div>
+              <div class="content">
+                <h4>Bali, Indonesia</h4>
+                <p>Discover an island paradise with ancient temples, emerald rice terraces, and world-renowned beaches.</p>
+                <div class="features">
+                  <span class="feature-tag">Adventure</span>
+                  <span class="feature-tag">Spiritual</span>
+                </div>
+                <div class="card-footer">
+                  <div class="tours-count">18 Immersive Tours</div>
+                  <a href="#" class="explore-btn">
+                    Discover <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Destination Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="image-wrapper">
+                <img src="assets/img/travel/destination-8.webp" alt="Machu Picchu, Peru" class="img-fluid">
+                <div class="overlay">
+                  <div class="badge new">New</div>
+                </div>
+              </div>
+              <div class="content">
+                <h4>Machu Picchu, Peru</h4>
+                <p>Trek through ancient Incan ruins and witness one of the world's most spectacular archaeological wonders.</p>
+                <div class="features">
+                  <span class="feature-tag">Adventure</span>
+                  <span class="feature-tag">Historical</span>
+                </div>
+                <div class="card-footer">
+                  <div class="tours-count">8 Guided Expeditions</div>
+                  <a href="#" class="explore-btn">
+                    Discover <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Destination Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="image-wrapper">
+                <img src="assets/img/travel/destination-12.webp" alt="Kyoto, Japan" class="img-fluid">
+              </div>
+              <div class="content">
+                <h4>Kyoto, Japan</h4>
+                <p>Immerse yourself in timeless Japanese traditions with serene temples, exquisite gardens, and historic districts.</p>
+                <div class="features">
+                  <span class="feature-tag">Cultural</span>
+                  <span class="feature-tag">Tranquil</span>
+                </div>
+                <div class="card-footer">
+                  <div class="tours-count">15 Cultural Journeys</div>
+                  <a href="#" class="explore-btn">
+                    Discover <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Destination Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="image-wrapper">
+                <img src="assets/img/travel/destination-3.webp" alt="Swiss Alps, Switzerland" class="img-fluid">
+              </div>
+              <div class="content">
+                <h4>Swiss Alps, Switzerland</h4>
+                <p>Embark on alpine adventures amidst pristine mountain landscapes with world-class skiing and hiking.</p>
+                <div class="features">
+                  <span class="feature-tag">Adventure</span>
+                  <span class="feature-tag">Scenic</span>
+                </div>
+                <div class="card-footer">
+                  <div class="tours-count">22 Mountain Experiences</div>
+                  <a href="#" class="explore-btn">
+                    Discover <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Destination Card -->
+
+          <div class="col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="image-wrapper">
+                <img src="assets/img/travel/destination-16.webp" alt="Maldives" class="img-fluid">
+              </div>
+              <div class="content">
+                <h4>Maldives</h4>
+                <p>Escape to an unparalleled paradise with crystalline waters, overwater villas, and supreme luxury.</p>
+                <div class="features">
+                  <span class="feature-tag">Luxury</span>
+                  <span class="feature-tag">Honeymoon</span>
+                </div>
+                <div class="card-footer">
+                  <div class="tours-count">6 Premium Getaways</div>
+                  <a href="#" class="explore-btn">
+                    Discover <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Destination Card -->
+
+        </div>
+
+        <div class="destinations-cta">
+          <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+              <h3>Seeking Your Perfect Destination?</h3>
+              <p>Our travel consultants excel at matching your dreams with the ideal destination based on your preferences, aspirations, and travel style.</p>
+              <div class="cta-buttons">
+                <a href="destinations.html" class="btn btn-primary">Explore All Destinations</a>
+                <a href="contact.html" class="btn btn-outline">Consult Our Experts</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Destinations Section -->
+
+    <!-- Featured Tours Section -->
+    <section id="featured-tours" class="featured-tours section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Signature Tours</h2>
+        <div><span>Experience Our</span> <span class="description-title">Premium Tour Collection</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row g-4">
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="destination-overlay">
+                <img src="assets/img/travel/tour-12.webp" alt="Alpine Mountain Adventure" class="img-fluid" loading="lazy">
+                <div class="card-overlay">
+                  <div class="badge-container">
+                    <span class="featured-badge">Best Seller</span>
+                    <span class="price-tag">$3,290</span>
+                  </div>
+                  <div class="card-details">
+                    <h5>Alpine Mountain Expedition</h5>
+                    <div class="meta-info">
+                      <span><i class="bi bi-calendar3"></i> 7 Days</span>
+                      <span><i class="bi bi-geo-alt"></i> Switzerland</span>
+                    </div>
+                    <p>Embark on an extraordinary journey through majestic alpine landscapes with expert guides and premium accommodations.</p>
+                    <div class="action-row">
+                      <a href="booking.html" class="explore-btn">Explore Tour</a>
+                      <div class="rating-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <small>4.7</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="destination-overlay">
+                <img src="assets/img/travel/tour-15.webp" alt="Tropical Island Hopping" class="img-fluid" loading="lazy">
+                <div class="card-overlay">
+                  <div class="badge-container">
+                    <span class="featured-badge hot">Special Offer</span>
+                    <span class="price-tag">$1,850</span>
+                  </div>
+                  <div class="card-details">
+                    <h5>Tropical Island Odyssey</h5>
+                    <div class="meta-info">
+                      <span><i class="bi bi-calendar3"></i> 6 Days</span>
+                      <span><i class="bi bi-geo-alt"></i> Philippines</span>
+                    </div>
+                    <p>Discover pristine islands with crystal-clear waters, vibrant marine life, and unparalleled natural beauty.</p>
+                    <div class="action-row">
+                      <a href="booking.html" class="explore-btn">Explore Tour</a>
+                      <div class="rating-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <small>4.9</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="destination-overlay">
+                <img src="assets/img/travel/tour-18.webp" alt="Cultural Heritage Tour" class="img-fluid" loading="lazy">
+                <div class="card-overlay">
+                  <div class="badge-container">
+                    <span class="featured-badge cultural">Cultural</span>
+                    <span class="price-tag">$2,640</span>
+                  </div>
+                  <div class="card-details">
+                    <h5>Ancient Cultural Immersion</h5>
+                    <div class="meta-info">
+                      <span><i class="bi bi-calendar3"></i> 9 Days</span>
+                      <span><i class="bi bi-geo-alt"></i> Cambodia</span>
+                    </div>
+                    <p>Journey through magnificent ancient temples and immerse yourself in rich cultural traditions and history.</p>
+                    <div class="action-row">
+                      <a href="booking.html" class="explore-btn">Explore Tour</a>
+                      <div class="rating-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star"></i>
+                        <small>4.5</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="destination-overlay">
+                <img src="assets/img/travel/tour-22.webp" alt="Wildlife Safari Experience" class="img-fluid" loading="lazy">
+                <div class="card-overlay">
+                  <div class="badge-container">
+                    <span class="featured-badge limited">Limited</span>
+                    <span class="price-tag">$4,120</span>
+                  </div>
+                  <div class="card-details">
+                    <h5>Wildlife Safari Adventure</h5>
+                    <div class="meta-info">
+                      <span><i class="bi bi-calendar3"></i> 12 Days</span>
+                      <span><i class="bi bi-geo-alt"></i> Kenya</span>
+                    </div>
+                    <p>Witness spectacular wildlife in their natural habitat with expert trackers and luxurious safari lodges.</p>
+                    <div class="action-row">
+                      <a href="booking.html" class="explore-btn">Explore Tour</a>
+                      <div class="rating-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <small>4.8</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="destination-overlay">
+                <img src="assets/img/travel/tour-25.webp" alt="Northern Lights Tour" class="img-fluid" loading="lazy">
+                <div class="card-overlay">
+                  <div class="badge-container">
+                    <span class="featured-badge new">New Experience</span>
+                    <span class="price-tag">$3,750</span>
+                  </div>
+                  <div class="card-details">
+                    <h5>Northern Lights Expedition</h5>
+                    <div class="meta-info">
+                      <span><i class="bi bi-calendar3"></i> 8 Days</span>
+                      <span><i class="bi bi-geo-alt"></i> Norway</span>
+                    </div>
+                    <p>Chase the magnificent aurora borealis while enjoying Arctic adventures and cozy Nordic accommodations.</p>
+                    <div class="action-row">
+                      <a href="booking.html" class="explore-btn">Explore Tour</a>
+                      <div class="rating-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <small>4.6</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="destination-overlay">
+                <img src="assets/img/travel/tour-28.webp" alt="Desert Journey" class="img-fluid" loading="lazy">
+                <div class="card-overlay">
+                  <div class="badge-container">
+                    <span class="featured-badge adventure">Adventure</span>
+                    <span class="price-tag">$2,180</span>
+                  </div>
+                  <div class="card-details">
+                    <h5>Golden Desert Expedition</h5>
+                    <div class="meta-info">
+                      <span><i class="bi bi-calendar3"></i> 6 Days</span>
+                      <span><i class="bi bi-geo-alt"></i> Morocco</span>
+                    </div>
+                    <p>Traverse magnificent desert landscapes, experience Berber culture, and sleep under star-filled skies.</p>
+                    <div class="action-row">
+                      <a href="booking.html" class="explore-btn">Explore Tour</a>
+                      <div class="rating-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star"></i>
+                        <small>4.4</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="destination-overlay">
+                <img src="assets/img/travel/tour-20.webp" alt="European City Tour" class="img-fluid" loading="lazy">
+                <div class="card-overlay">
+                  <div class="badge-container">
+                    <span class="featured-badge popular">Popular</span>
+                    <span class="price-tag">$1,560</span>
+                  </div>
+                  <div class="card-details">
+                    <h5>European Grand Tour</h5>
+                    <div class="meta-info">
+                      <span><i class="bi bi-calendar3"></i> 10 Days</span>
+                      <span><i class="bi bi-geo-alt"></i> Europe</span>
+                    </div>
+                    <p>Experience the cultural richness of Europe's most iconic cities with expert local guides and premium accommodations.</p>
+                    <div class="action-row">
+                      <a href="booking.html" class="explore-btn">Explore Tour</a>
+                      <div class="rating-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <small>4.7</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+          <div class="col-xl-3 col-lg-4 col-md-6">
+            <div class="destination-card">
+              <div class="destination-overlay">
+                <img src="assets/img/travel/tour-17.webp" alt="Luxury Island Retreat" class="img-fluid" loading="lazy">
+                <div class="card-overlay">
+                  <div class="badge-container">
+                    <span class="featured-badge luxury">Luxury</span>
+                    <span class="price-tag">$5,890</span>
+                  </div>
+                  <div class="card-details">
+                    <h5>Island Paradise Retreat</h5>
+                    <div class="meta-info">
+                      <span><i class="bi bi-calendar3"></i> 11 Days</span>
+                      <span><i class="bi bi-geo-alt"></i> Maldives</span>
+                    </div>
+                    <p>Indulge in ultimate luxury with private overwater villas, personalized service, and pristine tropical surroundings.</p>
+                    <div class="action-row">
+                      <a href="booking.html" class="explore-btn">Explore Tour</a>
+                      <div class="rating-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <small>5.0</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Item -->
+
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="tours.html" class="discover-more-btn">Discover More Extraordinary Journeys</a>
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Tours Section -->
+
+    <!-- Testimonials Home Section -->
+    <section id="testimonials-home" class="testimonials-home section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Testimonials</h2>
+        <div><span>What Our Distinguished Travelers</span> <span class="description-title">Are Saying</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row gy-4 justify-content-center">
+                  <div class="col-lg-6">
+                    <div class="testimonial-content">
+                      <p>
+                        <i class="bi bi-quote quote-icon-left"></i>
+                        <span>Shiva Sai Travels transformed our vacation into an extraordinary adventure. Their attention to detail and expert guidance created memories that will last a lifetime. Every aspect was flawlessly executed.</span>
+                        <i class="bi bi-quote quote-icon-right"></i>
+                      </p>
+                      <h3>Ajay Dharamsoth</h3>
+                      <h4>Luxury Travel Enthusiast</h4>
+                      <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-2 text-center">
+                    <img src="assets/img/person/person-m-9.webp" class="img-fluid testimonial-img" alt="">
+                  </div>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row gy-4 justify-content-center">
+                  <div class="col-lg-6">
+                    <div class="testimonial-content">
+                      <p>
+                        <i class="bi bi-quote quote-icon-left"></i>
+                        <span>Our family's journey through Southeast Asia was absolutely perfect. The team anticipated our every need and created experiences that delighted both children and adults. Exceptional service!</span>
+                        <i class="bi bi-quote quote-icon-right"></i>
+                      </p>
+                      <h3>Michael & Jennifer Chen</h3>
+                      <h4>Family Travel Specialists</h4>
+                      <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-2 text-center">
+                    <img src="assets/img/person/person-f-3.webp" class="img-fluid testimonial-img" alt="">
+                  </div>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="row gy-4 justify-content-center">
+                  <div class="col-lg-6">
+                    <div class="testimonial-content">
+                      <p>
+                        <i class="bi bi-quote quote-icon-left"></i>
+                        <span>As a solo traveler, safety and authentic experiences are my priorities. Shiva Sai Travels delivered beyond expectations with knowledgeable guides and carefully curated cultural encounters.</span>
+                        <i class="bi bi-quote quote-icon-right"></i>
+                      </p>
+                      <h3>Emily Rodriguez</h3>
+                      <h4>Solo Adventure Traveler</h4>
+                      <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-2 text-center">
+                    <img src="assets/img/person/person-f-8.webp" class="img-fluid testimonial-img" alt="">
+                  </div>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Home Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section">
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2>Begin Your Extraordinary Journey</h2>
+            <p>Connect with our travel experts today to start planning your personalized adventure. Let us transform your travel dreams into unforgettable realities.</p>
+            <div class="cta-buttons">
+              <a href="contact.html" class="btn btn-primary">Contact Our Experts</a>
+              <a href="tours.html" class="btn btn-outline-light">Explore Signature Tours</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Shiva Sai Travels</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>A-123 Main Street</p>
+            <p>New York, NY 10001</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+1 234 567 8900</span></p>
+            <p><strong>Email:</strong> <span>info@shivasaitravels.com</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="tours.html">Tours</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="tours.html">Adventure Tours</a></li>
+            <li><a href="tours.html">Luxury Getaways</a></li>
+            <li><a href="tours.html">Cultural Experiences</a></li>
+            <li><a href="tours.html">Family Vacations</a></li>
+            <li><a href="tours.html">Honeymoon Packages</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>Subscribe To Our Newsletter</h4>
+          <p>Join our community of travel enthusiasts and receive exclusive offers, destination insights, and travel inspiration.</p>
+          <form action="forms/newsletter.php" method="post" class="input-group mt-3">
+            <input type="email" name="email" class="form-control" placeholder="Enter your email" required="">
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Shiva Sai Travels</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
